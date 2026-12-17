@@ -45,7 +45,7 @@
 
 ## 已知说明
 
-- 上屏 Noua 双屏启动器自身数据异常时可能出现黑屏，与本应用无关。
+- 上屏 Nova 双屏启动器自身数据异常时可能出现黑屏，与本应用无关。
 - 若菜单中进入 ROM 列表/设置等子页面，下屏返回只关闭菜单，子页面请在上屏按返回操作。
 
 ## 构建
@@ -69,4 +69,4 @@ java -jar uber-apk-signer.jar --apks DraStic_r2.6.0.4a_build109_universal_rev.ap
 
 - 感谢 [R-YaTian](https://github.com/R-YaTian/DraStic_rev_i18n) 的 DraStic_rev_i18n 项目，以及 MiZai、爱折腾的胖虎的循环遮罩修改。
 - 本项目包含对 **DraStic APK** 的修改，仅用于研究、可访问性与本地化目的。DraStic 版权归 Exophase 所有，本项目与原作者无关联。
-- 上游 better-dual-screen-assistant 等项目采用 Source-Available License，本仓库仅限个人非商业用途的查看、编译与在自有设备上运行。
+- 仅限个人非商业用途的查看、编译与在自有设备上运行。
